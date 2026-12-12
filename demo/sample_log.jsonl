@@ -1,0 +1,109 @@
+{"type": "order", "round": 1, "state": {"round": 1, "hp": 100, "gold": 4, "level": 2, "shop": ["新兵", "新兵", "盾卫", "盾卫", "盾卫"]}, "order": {"intent": "主玩剑士，留 0 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 2, "gold_floor": 0, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 1, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 4, "gold_after": 3, "status": "ok"}
+{"type": "action", "round": 1, "timer": 24.5, "kind": "buy", "cmd": "shop:2", "intent": "新兵", "gold_before": 3, "gold_after": 2, "status": "ok"}
+{"type": "action", "round": 1, "timer": 24.0, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 2, "gold_after": 0, "status": "ok"}
+{"type": "action", "round": 1, "timer": 23.5, "kind": "move", "cmd": "move:bench:1:board:1", "intent": null, "gold_before": 0, "gold_after": 0, "status": "ok"}
+{"type": "action", "round": 1, "timer": 23.0, "kind": "move", "cmd": "move:bench:2:board:2", "intent": null, "gold_before": 0, "gold_after": 0, "status": "ok"}
+{"type": "order", "round": 2, "state": {"round": 2, "hp": 100, "gold": 6, "level": 3, "shop": ["新兵", "学徒", "新兵", "新兵", "新兵"]}, "order": {"intent": "主玩剑士，留 0 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 3, "gold_floor": 0, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 2, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 6, "gold_after": 5, "status": "fixed_by_reread"}
+{"type": "action", "round": 2, "timer": 24.5, "kind": "buy", "cmd": "shop:2", "intent": "学徒", "gold_before": 5, "gold_after": 4, "status": "ok"}
+{"type": "action", "round": 2, "timer": 24.0, "kind": "buy", "cmd": "shop:3", "intent": "新兵", "gold_before": 4, "gold_after": 3, "status": "ok"}
+{"type": "action", "round": 2, "timer": 23.5, "kind": "buy", "cmd": "shop:4", "intent": "新兵", "gold_before": 3, "gold_after": 2, "status": "ok"}
+{"type": "action", "round": 2, "timer": 23.0, "kind": "buy", "cmd": "shop:5", "intent": "新兵", "gold_before": 2, "gold_after": 1, "status": "ok"}
+{"type": "action", "round": 2, "timer": 22.5, "kind": "move", "cmd": "move:bench:2:board:2", "intent": null, "gold_before": 1, "gold_after": 1, "status": "ok"}
+{"type": "action", "round": 2, "timer": 22.0, "kind": "move", "cmd": "move:bench:1:board:3", "intent": null, "gold_before": 1, "gold_after": 1, "status": "ok"}
+{"type": "order", "round": 3, "state": {"round": 3, "hp": 100, "gold": 7, "level": 3, "shop": ["盾卫", "剑客", "盾卫", "学徒", "盾卫"]}, "order": {"intent": "主玩剑士，留 0 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 4, "gold_floor": 0, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 3, "timer": 25.0, "kind": "buy_xp", "cmd": "xp", "intent": null, "gold_before": 7, "gold_after": 3, "status": "ok"}
+{"type": "action", "round": 3, "timer": 24.5, "kind": "buy", "cmd": "shop:1", "intent": "盾卫", "gold_before": 3, "gold_after": 2, "status": "ok"}
+{"type": "action", "round": 3, "timer": 24.0, "kind": "buy", "cmd": "shop:2", "intent": "剑客", "gold_before": 2, "gold_after": 0, "status": "ok"}
+{"type": "action", "round": 3, "timer": 23.5, "kind": "move", "cmd": "move:bench:2:board:4", "intent": null, "gold_before": 0, "gold_after": 0, "status": "ok"}
+{"type": "action", "round": 3, "timer": 23.0, "kind": "sell", "cmd": "sell:bench:1", "intent": null, "gold_before": 0, "gold_after": 1, "status": "ok"}
+{"type": "order", "round": 4, "state": {"round": 4, "hp": 100, "gold": 7, "level": 4, "shop": ["新兵", "盾卫", "学徒", "学徒", "新兵"]}, "order": {"intent": "主玩剑士，留 20 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 4, "gold_floor": 20, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 4, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 7, "gold_after": 6, "status": "ok"}
+{"type": "action", "round": 4, "timer": 24.5, "kind": "buy", "cmd": "shop:5", "intent": "新兵", "gold_before": 6, "gold_after": 5, "status": "ok"}
+{"type": "action", "round": 4, "timer": 24.0, "kind": "move", "cmd": "move:bench:1:board:3", "intent": null, "gold_before": 5, "gold_after": 5, "status": "ok"}
+{"type": "action", "round": 4, "timer": 23.5, "kind": "sell", "cmd": "sell:bench:1", "intent": null, "gold_before": 5, "gold_after": 6, "status": "ok"}
+{"type": "order", "round": 5, "state": {"round": 5, "hp": 100, "gold": 12, "level": 4, "shop": ["剑客", "学徒", "学徒", "术士", "剑客"]}, "order": {"intent": "主玩剑士，留 20 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 4, "gold_floor": 20, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 5, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "剑客", "gold_before": 12, "gold_after": 10, "status": "ok"}
+{"type": "action", "round": 5, "timer": 24.5, "kind": "buy", "cmd": "shop:5", "intent": "剑客", "gold_before": 10, "gold_after": 8, "status": "ok"}
+{"type": "order", "round": 6, "state": {"round": 6, "hp": 100, "gold": 14, "level": 4, "shop": ["学徒", "学徒", "盾卫", "盾卫", "术士"]}, "order": {"intent": "主玩剑士，留 20 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 4, "gold_floor": 20, "max_refresh": 6, "fill_board": true}}
+{"type": "order", "round": 7, "state": {"round": 7, "hp": 100, "gold": 21, "level": 4, "shop": ["学徒", "术士", "新兵", "巫师", "剑客"]}, "order": {"intent": "主玩剑士，留 20 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 4, "gold_floor": 20, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 7, "timer": 25.0, "kind": "buy", "cmd": "shop:3", "intent": "新兵", "gold_before": 21, "gold_after": 20, "status": "ok"}
+{"type": "action", "round": 7, "timer": 24.5, "kind": "buy", "cmd": "shop:5", "intent": "剑客", "gold_before": 20, "gold_after": 18, "status": "ok"}
+{"type": "action", "round": 7, "timer": 24.0, "kind": "move", "cmd": "move:bench:1:board:2", "intent": null, "gold_before": 18, "gold_after": 18, "status": "ok"}
+{"type": "order", "round": 8, "state": {"round": 8, "hp": 90, "gold": 24, "level": 5, "shop": ["骑士", "骑士", "巫师", "骑士", "学徒"]}, "order": {"intent": "主玩剑士，留 30 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 5, "gold_floor": 30, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 8, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "骑士", "gold_before": 24, "gold_after": 22, "status": "fixed_by_reread"}
+{"type": "action", "round": 8, "timer": 24.5, "kind": "buy", "cmd": "shop:2", "intent": "骑士", "gold_before": 22, "gold_after": 20, "status": "ok"}
+{"type": "action", "round": 8, "timer": 24.0, "kind": "move", "cmd": "move:bench:1:board:3", "intent": null, "gold_before": 20, "gold_after": 20, "status": "ok"}
+{"type": "action", "round": 8, "timer": 23.5, "kind": "move", "cmd": "move:bench:2:board:5", "intent": null, "gold_before": 20, "gold_after": 20, "status": "ok"}
+{"type": "order", "round": 9, "state": {"round": 9, "hp": 90, "gold": 28, "level": 5, "shop": ["术士", "学徒", "新兵", "学徒", "学徒"]}, "order": {"intent": "主玩剑士，留 30 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 5, "gold_floor": 30, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 9, "timer": 25.0, "kind": "buy", "cmd": "shop:3", "intent": "新兵", "gold_before": 28, "gold_after": 27, "status": "ok"}
+{"type": "order", "round": 10, "state": {"round": 10, "hp": 90, "gold": 35, "level": 5, "shop": ["新兵", "守护者", "学徒", "圣骑", "剑豪"]}, "order": {"intent": "主玩剑士，留 30 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 5, "gold_floor": 30, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 10, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 35, "gold_after": 34, "status": "ok"}
+{"type": "action", "round": 10, "timer": 24.5, "kind": "buy", "cmd": "shop:4", "intent": "圣骑", "gold_before": 34, "gold_after": 30, "status": "ok"}
+{"type": "action", "round": 10, "timer": 24.0, "kind": "buy", "cmd": "shop:5", "intent": "剑豪", "gold_before": 30, "gold_after": 27, "status": "ok"}
+{"type": "action", "round": 10, "timer": 23.5, "kind": "move", "cmd": "move:bench:3:board:3", "intent": null, "gold_before": 27, "gold_after": 27, "status": "ok"}
+{"type": "action", "round": 10, "timer": 23.0, "kind": "move", "cmd": "move:bench:4:board:5", "intent": null, "gold_before": 27, "gold_after": 27, "status": "ok"}
+{"type": "action", "round": 10, "timer": 22.5, "kind": "sell", "cmd": "sell:bench:3", "intent": null, "gold_before": 27, "gold_after": 29, "status": "ok"}
+{"type": "action", "round": 10, "timer": 22.0, "kind": "sell", "cmd": "sell:bench:4", "intent": null, "gold_before": 29, "gold_after": 31, "status": "ok"}
+{"type": "order", "round": 11, "state": {"round": 11, "hp": 77, "gold": 39, "level": 5, "shop": ["新兵", "剑客", "骑士", "学徒", "学徒"]}, "order": {"intent": "主玩剑士，留 30 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 5, "gold_floor": 30, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 11, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 39, "gold_after": 38, "status": "ok"}
+{"type": "action", "round": 11, "timer": 24.5, "kind": "buy", "cmd": "shop:2", "intent": "剑客", "gold_before": 38, "gold_after": 36, "status": "ok"}
+{"type": "action", "round": 11, "timer": 24.0, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 36, "gold_after": 34, "status": "ok"}
+{"type": "action", "round": 11, "timer": 23.5, "kind": "buy", "cmd": "shop:2", "intent": "剑客", "gold_before": 34, "gold_after": 32, "status": "ok"}
+{"type": "action", "round": 11, "timer": 23.0, "kind": "buy", "cmd": "shop:5", "intent": "剑客", "gold_before": 32, "gold_after": 30, "status": "ok"}
+{"type": "order", "round": 12, "state": {"round": 12, "hp": 77, "gold": 39, "level": 5, "shop": ["守护者", "巫师", "学徒", "盾卫", "新兵"]}, "order": {"intent": "主玩剑士，留 30 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 5, "gold_floor": 30, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 12, "timer": 25.0, "kind": "buy", "cmd": "shop:5", "intent": "新兵", "gold_before": 39, "gold_after": 38, "status": "ok"}
+{"type": "action", "round": 12, "timer": 24.5, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 38, "gold_after": 36, "status": "ok"}
+{"type": "action", "round": 12, "timer": 24.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 36, "gold_after": 35, "status": "ok"}
+{"type": "action", "round": 12, "timer": 23.5, "kind": "buy", "cmd": "shop:2", "intent": "新兵", "gold_before": 35, "gold_after": 34, "status": "fixed_by_retry"}
+{"type": "action", "round": 12, "timer": 22.5, "kind": "buy", "cmd": "shop:3", "intent": "新兵", "gold_before": 34, "gold_after": 33, "status": "ok"}
+{"type": "action", "round": 12, "timer": 22.0, "kind": "buy", "cmd": "shop:5", "intent": "新兵", "gold_before": 33, "gold_after": 32, "status": "ok"}
+{"type": "action", "round": 12, "timer": 21.5, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 32, "gold_after": 30, "status": "ok"}
+{"type": "action", "round": 12, "timer": 21.0, "kind": "buy", "cmd": "shop:2", "intent": "新兵", "gold_before": 30, "gold_after": 29, "status": "ok"}
+{"type": "action", "round": 12, "timer": 20.5, "kind": "buy", "cmd": "shop:3", "intent": "剑客", "gold_before": 29, "gold_after": 27, "status": "ok"}
+{"type": "action", "round": 12, "timer": 20.0, "kind": "move", "cmd": "move:bench:1:board:5", "intent": null, "gold_before": 27, "gold_after": 27, "status": "ok"}
+{"type": "order", "round": 13, "state": {"round": 13, "hp": 62, "gold": 34, "level": 5, "shop": ["巫师", "术士", "新兵", "骑士", "盾卫"]}, "order": {"intent": "主玩剑士，留 30 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 5, "gold_floor": 30, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 13, "timer": 25.0, "kind": "buy", "cmd": "shop:3", "intent": "新兵", "gold_before": 34, "gold_after": 33, "status": "ok"}
+{"type": "action", "round": 13, "timer": 24.5, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 33, "gold_after": 31, "status": "ok"}
+{"type": "action", "round": 13, "timer": 24.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 31, "gold_after": 30, "status": "ok"}
+{"type": "action", "round": 13, "timer": 23.5, "kind": "buy", "cmd": "shop:4", "intent": "剑客", "gold_before": 30, "gold_after": 28, "status": "ok"}
+{"type": "action", "round": 13, "timer": 23.0, "kind": "move", "cmd": "move:bench:1:board:4", "intent": null, "gold_before": 28, "gold_after": 28, "status": "ok"}
+{"type": "order", "round": 14, "state": {"round": 14, "hp": 62, "gold": 36, "level": 5, "shop": ["守护者", "守护者", "新兵", "新兵", "骑士"]}, "order": {"intent": "主玩剑士，留 30 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 5, "gold_floor": 30, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 14, "timer": 25.0, "kind": "buy", "cmd": "shop:3", "intent": "新兵", "gold_before": 36, "gold_after": 35, "status": "ok"}
+{"type": "action", "round": 14, "timer": 24.5, "kind": "buy", "cmd": "shop:4", "intent": "新兵", "gold_before": 35, "gold_after": 34, "status": "ok"}
+{"type": "action", "round": 14, "timer": 24.0, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 34, "gold_after": 34, "status": "unfixed"}
+{"type": "action", "round": 14, "timer": 23.0, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 34, "gold_after": 32, "status": "ok"}
+{"type": "action", "round": 14, "timer": 22.5, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 32, "gold_after": 31, "status": "ok"}
+{"type": "action", "round": 14, "timer": 22.0, "kind": "buy", "cmd": "shop:2", "intent": "剑客", "gold_before": 31, "gold_after": 29, "status": "ok"}
+{"type": "action", "round": 14, "timer": 21.5, "kind": "buy", "cmd": "shop:4", "intent": "剑客", "gold_before": 29, "gold_after": 27, "status": "fixed_by_retry"}
+{"type": "order", "round": 15, "state": {"round": 15, "hp": 45, "gold": 34, "level": 5, "shop": ["新兵", "巫师", "盾卫", "术士", "盾卫"]}, "order": {"intent": "主玩剑士，留 30 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 5, "gold_floor": 30, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 15, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 34, "gold_after": 33, "status": "ok"}
+{"type": "action", "round": 15, "timer": 24.5, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 33, "gold_after": 31, "status": "ok"}
+{"type": "action", "round": 15, "timer": 24.0, "kind": "buy", "cmd": "shop:1", "intent": "大法师", "gold_before": 31, "gold_after": 27, "status": "ok"}
+{"type": "action", "round": 15, "timer": 23.5, "kind": "buy", "cmd": "shop:2", "intent": "新兵", "gold_before": 27, "gold_after": 26, "status": "ok"}
+{"type": "action", "round": 15, "timer": 23.0, "kind": "buy", "cmd": "shop:3", "intent": "新兵", "gold_before": 26, "gold_after": 25, "status": "ok"}
+{"type": "action", "round": 15, "timer": 22.5, "kind": "move", "cmd": "move:bench:3:board:4", "intent": null, "gold_before": 25, "gold_after": 25, "status": "ok"}
+{"type": "order", "round": 16, "state": {"round": 16, "hp": 27, "gold": 32, "level": 5, "shop": ["骑士", "盾卫", "盾卫", "学徒", "剑豪"]}, "order": {"intent": "主玩剑士，留 0 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 6, "gold_floor": 0, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 16, "timer": 25.0, "kind": "buy_xp", "cmd": "xp", "intent": null, "gold_before": 32, "gold_after": 28, "status": "ok"}
+{"type": "action", "round": 16, "timer": 24.5, "kind": "buy", "cmd": "shop:5", "intent": "剑豪", "gold_before": 28, "gold_after": 25, "status": "ok"}
+{"type": "action", "round": 16, "timer": 24.0, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 25, "gold_after": 23, "status": "ok"}
+{"type": "action", "round": 16, "timer": 23.5, "kind": "buy", "cmd": "shop:1", "intent": "剑客", "gold_before": 23, "gold_after": 21, "status": "ok"}
+{"type": "action", "round": 16, "timer": 23.0, "kind": "buy", "cmd": "shop:5", "intent": "剑豪", "gold_before": 21, "gold_after": 18, "status": "ok"}
+{"type": "action", "round": 16, "timer": 22.5, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 18, "gold_after": 16, "status": "ok"}
+{"type": "action", "round": 16, "timer": 22.0, "kind": "buy", "cmd": "shop:1", "intent": "剑豪", "gold_before": 16, "gold_after": 13, "status": "ok"}
+{"type": "action", "round": 16, "timer": 21.5, "kind": "buy", "cmd": "shop:2", "intent": "剑圣", "gold_before": 13, "gold_after": 9, "status": "ok"}
+{"type": "action", "round": 16, "timer": 21.0, "kind": "buy", "cmd": "shop:4", "intent": "剑豪", "gold_before": 9, "gold_after": 6, "status": "fixed_by_retry"}
+{"type": "action", "round": 16, "timer": 20.0, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 6, "gold_after": 4, "status": "fixed_by_reread"}
+{"type": "action", "round": 16, "timer": 19.5, "kind": "buy", "cmd": "shop:2", "intent": "剑豪", "gold_before": 4, "gold_after": 1, "status": "ok"}
+{"type": "action", "round": 16, "timer": 19.0, "kind": "move", "cmd": "move:bench:3:board:5", "intent": null, "gold_before": 1, "gold_after": 1, "status": "ok"}
+{"type": "action", "round": 16, "timer": 18.5, "kind": "move", "cmd": "move:bench:5:board:6", "intent": null, "gold_before": 1, "gold_after": 1, "status": "fixed_by_retry"}
+{"type": "order", "round": 16, "state": {"round": 16, "hp": 27, "gold": 1, "level": 6, "shop": ["圣骑", null, "剑客", "盾卫", "骑士"]}, "order": {"intent": "主玩剑士，留 0 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 6, "gold_floor": 0, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 17, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 7, "gold_after": 6, "status": "ok"}
+{"type": "action", "round": 17, "timer": 24.5, "kind": "buy", "cmd": "shop:2", "intent": "剑豪", "gold_before": 6, "gold_after": 3, "status": "ok"}
+{"type": "action", "round": 17, "timer": 24.0, "kind": "buy", "cmd": "shop:3", "intent": "新兵", "gold_before": 3, "gold_after": 2, "status": "ok"}
+{"type": "action", "round": 17, "timer": 23.5, "kind": "buy", "cmd": "shop:4", "intent": "新兵", "gold_before": 2, "gold_after": 1, "status": "ok"}
+{"type": "order", "round": 18, "state": {"round": 18, "hp": 7, "gold": 6, "level": 6, "shop": ["剑客", "盾卫", "术士", "骑士", "骑士"]}, "order": {"intent": "主玩剑士，留 0 金币", "wanted": ["新兵", "剑客", "剑豪", "剑圣", "大法师", "圣骑"], "level_to": 6, "gold_floor": 0, "max_refresh": 6, "fill_board": true}}
+{"type": "action", "round": 18, "timer": 25.0, "kind": "buy", "cmd": "shop:1", "intent": "剑客", "gold_before": 6, "gold_after": 4, "status": "ok"}
+{"type": "action", "round": 18, "timer": 24.5, "kind": "refresh", "cmd": "refresh", "intent": null, "gold_before": 4, "gold_after": 2, "status": "ok"}
+{"type": "action", "round": 18, "timer": 24.0, "kind": "buy", "cmd": "shop:1", "intent": "新兵", "gold_before": 2, "gold_after": 1, "status": "ok"}
