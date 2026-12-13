@@ -17,7 +17,7 @@
 
 ## Harness
 
-![harness](docs/architecture.png)
+![harness](docs/harness_overview.png)
 
 一个回合跑一遍：Perception 把截图读成 state，Planner 调一次 VLM 得到这回合的 order，Executor 照着 order 点鼠标，每点一下 Verifier 重读屏幕确认，全程写 log。
 
