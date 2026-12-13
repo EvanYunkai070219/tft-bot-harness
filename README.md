@@ -1,3 +1,5 @@
+![TFT Bot Harness](docs/banner.png)
+
 # tft-bot-harness
 
 让 VLM 像玩家一样打 TFT（云顶之弈 / 金铲铲）的 harness 设计。输入只有截图，输出只有鼠标操作，不读内存，不接引擎。
