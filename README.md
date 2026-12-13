@@ -1,21 +1,35 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/img/tft-logo-dark.svg">
-    <img src="docs/img/tft-logo-light.svg" width="300" alt="Teamfight Tactics">
-  </picture>
-</p>
+![TFT Bot Harness](docs/hero.png)
 
-<h1 align="center">tft-bot-harness</h1>
+**每回合规划一次，每次操作都验证。**
 
-<p align="center">
-  <img src="docs/img/shop.png" width="620" alt="商店里的五张牌：阿狸、亚索、金克丝、永恩、提莫">
-</p>
+让 VLM 像玩家一样打 TFT（云顶之弈 / 金铲铲）的 harness 设计。只读截图，只用鼠标，不读内存，不接引擎。现在是设计稿加伪代码，还没接真实客户端。
 
-让 VLM 像玩家一样打 TFT（云顶之弈 / 金铲铲）的 harness 设计。输入只有截图，输出只有鼠标操作，不读内存，不接引擎。
+[回合示例](#回合示例) · [系统架构](#系统架构) · [读屏与操作](#读屏与操作) · [验证与异常恢复](#验证与异常恢复) · [伪代码](#伪代码)
 
-现在是设计稿加伪代码，还没接真实客户端。
+## 回合示例
 
-## Harness
+![4-1 回合的商店：42 金币，7 级，保留 30 金币。五张牌依次是阿狸、亚索、金克丝、永恩、提莫，1 号格的亚索和 3 号格的永恩被选中](docs/round_example.png)
+
+4-1 回合，42 金币，7 级。Planner 这回合给出的 order 是：
+
+```json
+{"level_to": 7, "wanted": ["亚索", "永恩"], "gold_floor": 30, "max_refresh": 6}
+```
+
+升到 7 级，商店里出现亚索或永恩就买，金币不低于 30，最多刷新 6 次。
+
+已经 7 级，Executor 不用买经验，直接扫商店。1 号格是亚索，3 号格是永恩（格子从 0 数），各买一张。每买一张都重读屏幕，确认金币少了 4、那一格空了，再做下一步：
+
+```
+buy(1)   亚索   42 → 38 G   ok
+buy(3)   永恩   38 → 34 G   ok
+```
+
+买完剩 34。刷新一次花 2 金币，刷完还在 30 以上，所以 Executor 接着刷新找牌，直到金币降到 30、刷满 6 次或者时间快到。
+
+这一段是示意，不是真实对局的记录。
+
+## 系统架构
 
 ![harness](docs/harness_overview.png)
 
@@ -23,19 +37,13 @@
 
 VLM 一回合只调一次。备战阶段大概 30 秒，一次调用就要几秒，D 牌的时候一秒要点一下，每步都问模型来不及。所以模型只管这回合干什么，怎么点是代码的事。
 
-order 是一个小 JSON：
-
-```json
-{"level_to": 7, "wanted": ["亚索", "永恩"], "gold_floor": 30, "max_refresh": 6}
-```
-
-升到 7 级，商店里出现 <img src="docs/img/yasuo.png" width="22" align="top" alt=""> 亚索或 <img src="docs/img/yone.png" width="22" align="top" alt=""> 永恩就买，金币不低于 30，最多刷新 6 次。
+order 是一个小 JSON，就是上面回合示例里的那一条。
 
 Planner 的输入除了当前 state，还有本局的阵容计划和当前赛季的棋子、羁绊资料。资料放在文件里，版本更新时改文件，不改代码。模型给出的 order 先过一遍检查（棋子名存不存在，数值有没有越界），不过就退回一套固定规则。
 
 主循环见 [`pseudocode/harness.py`](pseudocode/harness.py)。
 
-## 交互
+## 读屏与操作
 
 ### 读屏
 
@@ -77,7 +85,7 @@ def execute(order):
 
 见 [`pseudocode/interact.py`](pseudocode/interact.py)。
 
-## 结果读取和失败检测
+## 验证与异常恢复
 
 没有引擎数据，一个动作成没成功只能靠再读一次屏幕。所以每个动作带一个 expected，做完重读，和 expected 比：
 
@@ -116,6 +124,16 @@ buy 的 expected 要懂规则：买到第三张同名牌会触发合成，备战
 
 见 [`pseudocode/verify.py`](pseudocode/verify.py)。
 
+## 伪代码
+
+| 文件 | 内容 |
+| --- | --- |
+| [`pseudocode/harness.py`](pseudocode/harness.py) | 主循环，Planner 的调用和 order 检查 |
+| [`pseudocode/interact.py`](pseudocode/interact.py) | 读屏、动作到坐标的翻译、按 order 买牌和升级 |
+| [`pseudocode/verify.py`](pseudocode/verify.py) | 每个动作的 expected、核对和重试、失败归类 |
+
+都是伪代码，不能直接运行。
+
 ---
 
-<sub>个人学习项目，与 Riot Games 无关，也未获其认可。Teamfight Tactics 标志和棋子图标来自 Riot 官网与 Data Dragon，版权和商标归 Riot Games, Inc. 所有。</sub>
+<sub>个人学习项目，与 Riot Games 无关，也未获其认可。横幅里的棋盘图和商店里的棋子图来自 Riot 官网与 Data Dragon，版权和商标归 Riot Games, Inc. 所有。</sub>
