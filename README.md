@@ -1,6 +1,6 @@
 ![TFT Bot Harness](docs/banner.png)
 
-# tft-bot-harness
+# <img src="docs/img/spatula.png" width="36" align="top" alt="金铲铲"> tft-bot-harness
 
 让 VLM 像玩家一样打 TFT（云顶之弈 / 金铲铲）的 harness 设计。输入只有截图，输出只有鼠标操作，不读内存，不接引擎。
 
@@ -21,6 +21,8 @@ order 是一个小 JSON：
 ```
 
 升到 7 级，商店里出现亚索或永恩就买，金币不低于 30，最多刷新 6 次。
+
+<img src="docs/img/yasuo.png" width="56" alt="亚索" title="亚索"> <img src="docs/img/yone.png" width="56" alt="永恩" title="永恩">
 
 Planner 的输入除了当前 state，还有本局的阵容计划和当前赛季的棋子、羁绊资料。资料放在文件里，版本更新时改文件，不改代码。模型给出的 order 先过一遍检查（棋子名存不存在，数值有没有越界），不过就退回一套固定规则。
 
@@ -46,6 +48,8 @@ TFT 的界面布局是固定的，所以按区域裁图分开处理，不把整�
 buy(slot)   sell(unit)   refresh()   buy_xp()
 move(src, dst)   equip(item, unit)   pick_augment(i)
 ```
+
+比如 `equip(无尽之刃, 亚索)`：<img src="docs/img/infinity_edge.png" width="28" align="top" alt="无尽之刃"> → <img src="docs/img/yasuo.png" width="28" align="top" alt="亚索">，harness 把它翻译成一次从装备栏到棋子所在格的拖拽。
 
 Executor 拿到 order 后先升级，再扫商店买 wanted 里的牌，钱够就刷新接着扫，直到金币到 gold_floor 或者时间快到：
 
@@ -106,3 +110,7 @@ buy 的 expected 要懂规则：买到第三张同名牌会触发合成，备战
 线上对局没法整局重放，对手和商店都是随机的。但 log 里存了截图和 state，把截图重新喂给 Perception、把 state 重新喂给 Planner，前两类问题可以离线复现，改完用同一批数据回归。
 
 见 [`pseudocode/verify.py`](pseudocode/verify.py)。
+
+---
+
+本项目是个人学习项目，与 Riot Games 无关，也未获其认可。Teamfight Tactics 标志、棋子和装备图标来自 Riot 官网与 Data Dragon，版权和商标归 Riot Games, Inc. 所有。
