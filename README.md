@@ -17,7 +17,7 @@
 
 ## Harness
 
-![harness](docs/harness.png)
+![harness](docs/architecture.png)
 
 一个回合跑一遍：Perception 把截图读成 state，Planner 调一次 VLM 得到这回合的 order，Executor 照着 order 点鼠标，每点一下 Verifier 重读屏幕确认，全程写 log。
 
@@ -39,7 +39,7 @@ Planner 的输入除了当前 state，还有本局的阵容计划和当前赛季
 
 ### 读屏
 
-![screen](docs/screen.png)
+![screen](docs/ui_zones.png)
 
 TFT 的界面布局是固定的，所以按区域裁图分开处理，不把整屏丢给 VLM：
 
@@ -93,7 +93,7 @@ buy 的 expected 要懂规则：买到第三张同名牌会触发合成，备战
 
 对不上的时候：
 
-![verify](docs/verify.png)
+![verify](docs/verify_flow.png)
 
 先等一下重读，多半是动画没播完。再重试一次，多半是没点上。还不行就跳过这个动作，以屏幕为准更新账本。连续 3 次失败这回合就停手，下回合让 Planner 重新来。
 
