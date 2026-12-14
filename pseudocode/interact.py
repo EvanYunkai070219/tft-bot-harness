@@ -31,7 +31,8 @@ def execute(order):
     refreshed = 0
     while s.timer > 1.5:
         for slot, unit in enumerate(s.shop):
-            if unit in order.wanted and s.gold >= cost(unit) and has_room(s, unit):
+            if (unit in order.wanted and has_room(s, unit)
+                    and s.gold - cost(unit) >= order.gold_floor):
                 s = act(buy(slot))
         if s.gold - 2 < order.gold_floor or refreshed == order.max_refresh:
             break
